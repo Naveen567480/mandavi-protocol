@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Project</title>
+    <link rel="stylesheet" href="style.css" type="text/css">
+</head>
+<body> 
+    <marquee behaviour="scroll" direction="right" scrollamount="10">Welcome to Mandavi Portal</marquee>
+    <header>
+        <div id="schoolname">
+       <h4 id="mandavi">MANDVAI</h4>
+        <h4 id="secondary"> Secondary</h4>
+        <h4 id="school"> School</h4>
+    </div>
+    <ul>
+    <li><a href="#">🏠Home</a></li>
+    <li><a href="#">Course</a></li>
+    <li><a href="#">Staff Members</a></li>
+    <li><a href="#">Contacts</a></li>
+    </ul>
+</header>
+<div id="content">
+    <div>
+    <h1>Welcome to Mandavi Secondary School</h1>
+    <p>Mandavi Secondary School is a prestigious educational institution committed to providing quality education and fostering holistic development in students. Established in 2016 B.S, the school has a rich history of academic excellence and a strong emphasis on character building.</p>
+</div>
+     <div id="schoolimage">
+        <img class="slide"src="schl2.jpg" alt="school image"> 
+        <img class="slide"src="schl3.jpg" alt="school image">
+        <img class="slide"src="schl4.jpg" alt="school image">
+        <img class="slide"src="schl5.jpg" alt="school image">
+        <img class="slide"src="madam.jpg" alt="school image">
+    </div>
+</div>
+<div id="mission">
+    <h2>Our Mission</h2>
+    <p>At Mandavi Secondary School, our mission is to nurture and empower students to become responsible global citizens through a comprehensive education that emphasizes academic excellence, critical thinking, creativity, and ethical values. We strive to create a supportive and inclusive learning environment that encourages students to reach their full potential and contribute positively to society.</p>
+    </div>
+<script>
+    // slideshow: fade between images every 3s
+    document.addEventListener('DOMContentLoaded', function () {
+      const slides = Array.from(document.querySelectorAll('.slide'));
+      if (!slides.length) return;
+      let currentIndex = 0;
+      const intervalMs = 3000;
+
+      function showSlide(index) {
+        slides.forEach((s, i) => s.classList.toggle('visible', i === index));
+      }
+
+      setInterval(() => {
+        currentIndex = (currentIndex + 1) % slides.length;
+        showSlide(currentIndex);
+      }, intervalMs);
+    });
+</script>
+</body>
+</html>
