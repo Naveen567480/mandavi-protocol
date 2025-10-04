@@ -15,8 +15,15 @@
         <h4 id="school"> School</h4>
     </div>
     <ul>
-    <li><a href="#">🏠Home</a></li>
-    <li><a href="#">Course</a></li>
+    <li><a href="#" title="Home">🏠Home</a></li> 
+    <!-- <li><a href="#">Course</a></li> -->
+    <li><select name="Course" id="Course" title="Course">
+            <option value="" disabled selected hidden>Course</option>
+            <option value="CE">Computer Engineering</option>
+            <option value="commerce">Commerce</option>
+            <option value="Education">Education</option>
+            <option value="Management">Management</option>
+    </select></li>
     <li><a href="#">Staff Members</a></li>
     <li><a href="#">Contacts</a></li>
     </ul>
@@ -30,8 +37,11 @@
         <img class="slide"src="schl2.jpg" alt="school image"> 
         <img class="slide"src="schl3.jpg" alt="school image">
         <img class="slide"src="schl4.jpg" alt="school image">
-        <img class="slide"src="schl5.jpg" alt="school image">
         <img class="slide"src="madam.jpg" alt="school image">
+        <img class="slide"src="schl6.jpg" alt="school image">
+        <img class="slide"src="schl7.jpg" alt="school image">
+        <img class="slide"src="schl9.jpg" alt="school image">
+        <img class="slide"src="schl11.jpg" alt="school image">        
     </div>
 </div>
 <div id="mission">
@@ -40,7 +50,7 @@
     </div>
 <script>
     // slideshow: fade between images every 3s
-    document.addEventListener('DOMContentLoaded', function () {
+  /*  document.addEventListener('DOMContentLoaded', function () {
       const slides = Array.from(document.querySelectorAll('.slide'));
       if (!slides.length) return;
       let currentIndex = 0;
@@ -54,7 +64,7 @@
         currentIndex = (currentIndex + 1) % slides.length;
         showSlide(currentIndex);
       }, intervalMs);
-    });
+    });*/
 </script>
 </body>
 </html>

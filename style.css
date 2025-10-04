@@ -23,6 +23,8 @@ header{
     font-size: 15px;
     align-items: center;
     overflow: hidden;
+    cursor: pointer;
+    position:relative;
 }
 ul,li,a{
     text-decoration: none;
@@ -41,6 +43,21 @@ a{
     padding: 15px;
     color: black;
     font-weight: bold;
+}
+select{
+    font-size: 1em;
+    font-weight: bold;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: none;
+    cursor: pointer;
+}
+li:hover{
+    background-color: white;
+    border-radius: 10px;
+    transition: 0.5s;
+    padding: 15px;
 }
 #schoolname{
     display: flex;
@@ -75,7 +92,32 @@ a{
     position: relative;
    width: 100vw;
    height: 500px;
-   overflow: hidden; /* keep slides clipped inside this box */
+   overflow: hidden;
+    background-image: url(schl2.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    animation: changeImage 7s infinite;
+}
+@keyframes changeImage{
+    0%{
+        background-image: url(schl2.jpg);
+    }
+    20%{
+        background-image: url(schl3.jpg);
+    }
+    40%{
+        background-image: url(schl4.jpg);
+    }
+    60%{
+        background-image: url(madam.jpg);
+    }
+    80%{
+        background-image: url(schl7.jpg);
+    }
+    100%{
+        background-image: url(schl2.jpg);
+    }
 }
 .slide {
       position: absolute;
